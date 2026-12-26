@@ -75,5 +75,5 @@ All devices are grounded properly
 
 3. Buffer Overflow
 
-4\. Deadband
+4. Deadband
 
