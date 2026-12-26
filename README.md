@@ -55,8 +55,7 @@ channel 12 reserved
 
 
 
-\##Hardward connection
-
+## Hardward connection
 SBUS to pico GP9 (UART1 RX) and PCA9685 SDA \& SCL to pico GP0 \& GP1 (I2C0)
 
 4k7 pull up resistor connected to both SDA \& SDL correspondingly  
@@ -68,13 +67,13 @@ All devices are grounded properly
 
 
 
-\###Program precaution
+### Program precaution
 
 1. Avoid Bit-shifting misalignment and Sync drifting, parse all 16 channels first and map to appropriate PWM output, discard what's not needed.
 
-2\. Bit Packing
+2. Bit Packing
 
-3\. Buffer Overflow
+3. Buffer Overflow
 
 4\. Deadband
 
