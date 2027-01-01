@@ -41,17 +41,17 @@ channel 10 - PWM 11
 
 channel 11 - PWM 12
 
-channel 12 - NOT USE
+channel 12 - Fail-Safe
 
 
 
 
 
-ROV motion using channel 1-4 (PWM 0-3) corresponding to mecanum wheel configuration + 2 upward mount propeller responsible for take off (identical, therefor output PWM 4 and 5 are always equal);
+ROV motion using channel 1-4 (PWM 0-3) corresponding to Mecanum wheel configuration + 2 upward mount propeller responsible for diving (identical, therefor output PWM 4 and 5 are always equal);
 
-channel 5-11 one to one mapping to PWM 6-12;
+channel 5-11 one to one mapping to PWM 6-12 for Robot Arms;
 
-channel 12 reserved
+channel 12 Fail-Safe
 
 
 
